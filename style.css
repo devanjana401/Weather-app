@@ -90,3 +90,25 @@ body{
     margin-top: 10px;
     display: none;
 }
+@media (max-width: 600px) {
+    .search {
+        flex-direction: row;
+        gap: 4px;
+    }
+
+    .search input {
+        width: 100%;
+        font-size: 16px;
+        height: 40px;
+        padding: 10px 10px;
+    }
+
+    .search button {
+        width: 40px;
+        height: 40px;
+    }
+
+    .search button img {
+        width: 20px;
+    }
+}
